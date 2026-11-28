@@ -55,7 +55,7 @@
             "open_issues": 6,
             "owner": "jorgef",
             "repo": "engineeringladders",
-            "stars": 8560,
+            "stars": 8559,
             "topics": []
           },
           "first_seen": "2026-08-29T00:45:04.859Z"
@@ -76,7 +76,7 @@
             "open_issues": 1,
             "owner": "posquit0",
             "repo": "awesome-engineering-ladders",
-            "stars": 123,
+            "stars": 122,
             "topics": [
               "awesome",
               "awesome-engineering",
@@ -111,7 +111,7 @@
                 "open_issues": 23,
                 "owner": "viraptor",
                 "repo": "reverse-interview",
-                "stars": 28672,
+                "stars": 28670,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:45:04.859Z"
@@ -140,7 +140,7 @@
             "open_issues": 4,
             "owner": "basecamp",
             "repo": "handbook",
-            "stars": 6668,
+            "stars": 6667,
             "topics": []
           },
           "first_seen": "2026-08-29T00:45:04.859Z"
@@ -172,7 +172,7 @@
                 "open_issues": 11,
                 "owner": "danluu",
                 "repo": "post-mortems",
-                "stars": 12757,
+                "stars": 12761,
                 "topics": [
                   "debugging",
                   "hacktoberfest",
@@ -205,7 +205,7 @@
             "open_issues": 647,
             "owner": "codecrafters-io",
             "repo": "build-your-own-x",
-            "stars": 565994,
+            "stars": 566192,
             "topics": [
               "awesome-list",
               "free",
@@ -233,7 +233,7 @@
             "open_issues": 35,
             "owner": "binhnguyennus",
             "repo": "awesome-scalability",
-            "stars": 76078,
+            "stars": 76093,
             "topics": [
               "architecture",
               "awesome",
@@ -275,7 +275,7 @@
             "open_issues": 6,
             "owner": "aphyr",
             "repo": "distsys-class",
-            "stars": 10407,
+            "stars": 10408,
             "topics": []
           },
           "first_seen": "2026-08-29T00:45:04.859Z"
@@ -304,10 +304,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T18:47:20Z",
-                "open_issues": 7,
+                "open_issues": 9,
                 "owner": "nilbuild",
                 "repo": "developer-roadmap",
-                "stars": 372902,
+                "stars": 372958,
                 "topics": [
                   "angular-roadmap",
                   "backend-roadmap",
@@ -347,7 +347,7 @@
                 "open_issues": 27,
                 "owner": "jwasham",
                 "repo": "coding-interview-university",
-                "stars": 365137,
+                "stars": 365169,
                 "topics": [
                   "algorithm",
                   "algorithms",
@@ -385,7 +385,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-01-11T02:00:26Z",
-                "open_issues": 428,
+                "open_issues": 430,
                 "owner": "sbilly",
                 "repo": "awesome-security",
                 "stars": 15183,
@@ -447,7 +447,7 @@
                 "open_issues": 178,
                 "owner": "open-guides",
                 "repo": "og-aws",
-                "stars": 36462,
+                "stars": 36460,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:45:04.859Z"
@@ -471,11 +471,11 @@
                 "id": 191599624,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-27T17:29:36Z",
+                "last_commit": "2026-11-28T16:13:39Z",
                 "open_issues": 1,
                 "owner": "kdeldycke",
                 "repo": "awesome-billing",
-                "stars": 1387,
+                "stars": 1388,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -556,7 +556,7 @@
                 "open_issues": 41,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74926,
+                "stars": 74931,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:45:04.859Z"
@@ -577,7 +577,7 @@
                 "open_issues": 43,
                 "owner": "EthicalML",
                 "repo": "awesome-production-machine-learning",
-                "stars": 21128,
+                "stars": 21127,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -685,10 +685,10 @@
             "language": "CSS",
             "license": "CC0-1.0",
             "last_commit": "2026-11-07T22:12:37Z",
-            "open_issues": 107,
+            "open_issues": 108,
             "owner": "dend",
             "repo": "awesome-product-management",
-            "stars": 2481,
+            "stars": 2484,
             "topics": [
               "awesome",
               "awesome-list",
@@ -712,10 +712,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-25T19:30:55Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "yuhenobi",
             "repo": "awesome-product-manager",
-            "stars": 340,
+            "stars": 341,
             "topics": [
               "awesome",
               "awesome-list",
@@ -747,7 +747,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 543953,
+            "stars": 544395,
             "topics": [
               "awesome",
               "awesome-list",
@@ -774,7 +774,7 @@
             "open_issues": 152,
             "owner": "kilimchoi",
             "repo": "engineering-blogs",
-            "stars": 39051,
+            "stars": 39053,
             "topics": [
               "engineering-blogs",
               "lists",
@@ -801,7 +801,7 @@
             "open_issues": 67,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33812,
+            "stars": 33810,
             "topics": []
           },
           "first_seen": "2026-08-29T00:45:04.859Z"
@@ -822,7 +822,7 @@
             "open_issues": 4,
             "owner": "kdeldycke",
             "repo": "awesome-falsehood",
-            "stars": 27898,
+            "stars": 27897,
             "topics": [
               "awesome",
               "awesome-list",
@@ -991,7 +991,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:16:12.936Z",
+    "last_updated": "2026-11-28T22:37:37.033Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups",
@@ -1003,7 +1003,7 @@
       "open_issues": 13,
       "owner": "kuchin",
       "repo": "awesome-cto",
-      "stars": 35807,
+      "stars": 35806,
       "topics": [
         "architecture",
         "awesome",
